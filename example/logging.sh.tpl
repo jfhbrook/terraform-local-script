@@ -6,7 +6,7 @@ COLOR_GREEN='\e[0;32m'
 COLOR_MAGENTA='\e[0;35m'
 COLOR_RESET='\e[0m'
 
-LOG_LEVEL="$${FATLINE_LOG_LEVEL:-INFO}"
+LOG_LEVEL="$${LOG_LEVEL:-INFO}"
 DEBUG="$${DEBUG:-}"
 
 function is-debug {

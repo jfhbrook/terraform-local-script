@@ -6,7 +6,7 @@ format:
 
 lint:
   tflint --recursive
-  terraform -chdir=example apply
+  terraform -chdir=example apply -auto-approve
   shellcheck example/bin/example
 
 publish:
