@@ -8,3 +8,6 @@ lint:
   tflint --recursive
   terraform -chdir=example apply
   shellcheck example/bin/example
+
+publish:
+  tfmod publish
